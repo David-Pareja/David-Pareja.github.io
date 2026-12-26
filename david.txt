@@ -6,8 +6,9 @@ Computer science student at Pace University, New York. Minor in cybersecurity. G
 - DripImprint: Chrome extension showing the water, energy and carbon cost of AI prompts. 1st place, Pace Sunflower Hackathon.
 - AlgoStockAlert: stock signal and alerts dashboard in React and TypeScript.
 - Civic Lens: nonpartisan policy quiz, co-built on a team of five. https://civic-lens-latest.onrender.com
-- AutoSchedule: Chrome extension that turns shift emails into calendar events.
+- AutoSchedule: Chrome extension that turns shift emails into calendar events. https://github.com/David-Pareja/AutoSchedule
 - MoodBoard: image analysis with Google Cloud Vision.
+- DraftForge: early-stage fantasy esports startup, starting with VALORANT; founding full-stack engineer. https://www.linkedin.com/company/draftforge/
 
 ## Contact
 - d.pareja.armando@gmail.com
