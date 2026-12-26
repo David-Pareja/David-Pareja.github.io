@@ -9,14 +9,14 @@ for (const [id, t] of [["index", "David Pareja"], ["showcase", "Showcase, David 
 <title>${t}</title>
 <meta name="description" content="${desc}">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=12">
+<link rel="stylesheet" href="assets/style.css?v=15">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("nyc-theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
 </head>
 <body data-page="${id}">
 <a class="skip" href="#main">Skip to content</a>
 ${id === "showcase" ? "" : '<div class="blur" aria-hidden="true"></div>\n'}<main id="main" tabindex="-1"><noscript><h1>David Pareja</h1><p>${desc}</p></noscript></main>
-<script src="content.js?v=12"></script>
-${id === "showcase" ? '<script src="assets/vendor/three.min.js"></script>\n<script src="assets/geo.js?v=12"></script>\n<script src="assets/music.js?v=12"></script>\n<script src="assets/city.js?v=12"></script>\n' : ""}<script src="assets/app.js?v=12"></script>
+<script src="content.js?v=15"></script>
+${id === "showcase" ? '<script src="assets/vendor/three.min.js"></script>\n<script src="assets/geo.js?v=15"></script>\n<script src="assets/music.js?v=15"></script>\n<script src="assets/city.js?v=15"></script>\n' : ""}<script src="assets/app.js?v=15"></script>
 </body>
 </html>
 `);
